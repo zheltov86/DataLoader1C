@@ -1,0 +1,19 @@
+# EDT workspace
+.metadata/
+.project
+.build/
+/bin/
+
+# 1C platform
+*.cfg
+*.log
+*.bak
+*.dat
+*.sav
+1Cv8.1CD
+1Cv8tmp/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
